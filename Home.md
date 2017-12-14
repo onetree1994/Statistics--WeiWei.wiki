@@ -1,3 +1,3 @@
-Welcome to the Statistics--WeiWei wiki!
+A test of updating Pictures.
 
 
